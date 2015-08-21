@@ -10,6 +10,9 @@ git submodule update --init --recursive
 ./build-windows.bat
 # OR
 ./build-linux.sh
+
+# Alternatively, generate a project to further develop the module with. This will be location in ./project
+premake5 vs2015
 ```
 
 You'll (by default) find your built module in ./bin.
